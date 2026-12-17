@@ -4,7 +4,7 @@
 
 ## Ссылка на сайт
 
-https://nikfic-dotcom.github.io/zakrivayuschiy-teg-ad/
+https://hfiejxbekngkr.github.io/zakrivayuschiy-teg-ad/
 
 ## Что сделано
 
